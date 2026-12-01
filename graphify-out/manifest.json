@@ -49,16 +49,6 @@
     "ast_hash": "ff2a0ee99c892812400cab03d53cfc6b",
     "semantic_hash": "ff2a0ee99c892812400cab03d53cfc6b"
   },
-  "app/Http/Controllers/Auth/EmailVerificationNotificationController.php": {
-    "mtime": 1755796372.0,
-    "ast_hash": "68ced5fefa7a2362391bc17048d150a4",
-    "semantic_hash": "68ced5fefa7a2362391bc17048d150a4"
-  },
-  "app/Http/Controllers/Auth/EmailVerificationPromptController.php": {
-    "mtime": 1755796372.0,
-    "ast_hash": "4db303abeb651f002a29a155b036c79f",
-    "semantic_hash": "4db303abeb651f002a29a155b036c79f"
-  },
   "app/Http/Controllers/Auth/NewPasswordController.php": {
     "mtime": 1756128258.0,
     "ast_hash": "4a8999ca67b92fac64ec4a4f8e35d202",
@@ -73,11 +63,6 @@
     "mtime": 1795577094.3747272,
     "ast_hash": "02924136b17075e0cfdde74423e14b36",
     "semantic_hash": "02924136b17075e0cfdde74423e14b36"
-  },
-  "app/Http/Controllers/Auth/VerifyEmailController.php": {
-    "mtime": 1755796372.0,
-    "ast_hash": "bd5e81dcfb94c5eb92d46e4fd192332e",
-    "semantic_hash": "bd5e81dcfb94c5eb92d46e4fd192332e"
   },
   "app/Http/Controllers/Controller.php": {
     "mtime": 1755796372.0,
@@ -115,9 +100,9 @@
     "semantic_hash": "adb9de3a9ad0055b03f6ac70468cc875"
   },
   "app/Http/Controllers/Settings/ProfileController.php": {
-    "mtime": 1795577094.3747272,
-    "ast_hash": "92a8ff3131316b99f63a2637b92b6fff",
-    "semantic_hash": "92a8ff3131316b99f63a2637b92b6fff"
+    "mtime": 1796093540.7612286,
+    "ast_hash": "cda1c6807c86107ba4a0389d476ce653",
+    "semantic_hash": ""
   },
   "app/Http/Controllers/UserRejectionController.php": {
     "mtime": 1780541691.6921382,
@@ -490,14 +475,14 @@
     "semantic_hash": "2d5071f48de96a6f8690c156544916b1"
   },
   "database/seeders/DatabaseSeeder.php": {
-    "mtime": 1795700141.2338781,
-    "ast_hash": "81dae5031316636dbe37632424c06ac1",
-    "semantic_hash": "81dae5031316636dbe37632424c06ac1"
+    "mtime": 1796093552.3448973,
+    "ast_hash": "f98574c4a2e2c4990ebeb6a1cf2841f9",
+    "semantic_hash": ""
   },
   "database/seeders/ReasonListSeeder.php": {
-    "mtime": 1761548725.7173836,
-    "ast_hash": "d1182f625091a1825f5e3f811e7023b4",
-    "semantic_hash": "d1182f625091a1825f5e3f811e7023b4"
+    "mtime": 1796093551.5672407,
+    "ast_hash": "dec2485439e791164b06aba910a3e57f",
+    "semantic_hash": ""
   },
   "database/seeders/WlnDisplaySeeder.php": {
     "mtime": 1780541691.713982,
@@ -1134,11 +1119,6 @@
     "ast_hash": "67ce1834e496ca62f98a26051cb22249",
     "semantic_hash": "67ce1834e496ca62f98a26051cb22249"
   },
-  "resources/js/pages/auth/verify-email.tsx": {
-    "mtime": 1794798737.2826803,
-    "ast_hash": "fad01771cdfa2f71cddaf52f1bafe48e",
-    "semantic_hash": "fad01771cdfa2f71cddaf52f1bafe48e"
-  },
   "resources/js/pages/customer/dashboard.tsx": {
     "mtime": 1795664227.5220864,
     "ast_hash": "31bfc2b02ee1cc83e17d3e88441ec5c2",
@@ -1255,9 +1235,9 @@
     "semantic_hash": "557caf5dade3b0a862ffc235e89c2a37"
   },
   "routes/auth.php": {
-    "mtime": 1780541691.7559013,
-    "ast_hash": "3b3183106b6af93a2c0ffb29f6f22623",
-    "semantic_hash": "3b3183106b6af93a2c0ffb29f6f22623"
+    "mtime": 1796093550.84084,
+    "ast_hash": "c342745d5f4c42ed85fb94fbbc53f958",
+    "semantic_hash": ""
   },
   "routes/console.php": {
     "mtime": 1755796372.0,
@@ -2254,11 +2234,6 @@
     "ast_hash": "f6efa3abac10e293df22c2e4a53fbe9a",
     "semantic_hash": ""
   },
-  "AGENTS.md": {
-    "mtime": 1795776757.5163817,
-    "ast_hash": "21ceb6533048be51308e69e7b74a35cf",
-    "semantic_hash": ""
-  },
   "CLAUDE.md": {
     "mtime": 1795776757.1513262,
     "ast_hash": "8813df2f67402038358019a7a86388db",
@@ -2432,6 +2407,11 @@
   "public/logo.svg": {
     "mtime": 1756784104.878738,
     "ast_hash": "c2c191e507d4eb123e1724876228989f",
+    "semantic_hash": ""
+  },
+  "tests/Feature/SchemaGapsTest.php": {
+    "mtime": 1796093441.1526682,
+    "ast_hash": "4ba82f86faa9f4f6a46f918d1ed96371",
     "semantic_hash": ""
   }
 }

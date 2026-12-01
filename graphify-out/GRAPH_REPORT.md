@@ -1,16 +1,16 @@
-# Graph Report - TDFCapp  (2026-11-27)
+# Graph Report - TDFCapp  (2026-12-01)
 
 ## Corpus Check
-- 453 files · ~264,465 words
+- 449 files · ~264,058 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2516 nodes · 3367 edges · 358 communities (208 shown, 150 thin omitted)
+- 2503 nodes · 3335 edges · 354 communities (205 shown, 149 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 52 edges (avg confidence: 0.78)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `171ea763`
+- Built from commit: `3a3dddb2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -43,7 +43,6 @@
 - .store
 - LoanTransactionController
 - profile.tsx
-- auth-simple-layout.tsx
 - DashboardController
 - Illuminate\Database\Seeder
 - breadcrumbs.tsx
@@ -131,12 +130,10 @@
 - ziggy-js
 - constants.ts
 - ziggy.js
-- calculator.tsx
 - What You Must Do When Invoked
 - What You Must Do When Invoked
 - Laravel + Inertia.js + React
 - Laravel 13 Testing — Pest PHP 4 & PHPUnit 12
-- Illuminate\Database\Eloquent\Model
 - Spatie Version Control Guidelines
 - 5. Re-render Optimization
 - TDFC Companion App — Color palette & dark mode implementation guide
@@ -256,7 +253,6 @@
 - Framework Detection
 - graphify reference: GitHub clone and cross-repo merge
 - graphify reference: transcribe video and audio
-- AGENTS.md
 - .claude/CLAUDE.md
 - .claude/skills/graphify/references/extraction-spec.md
 - Define Factories with Typed Fake Data
@@ -336,9 +332,9 @@
 ## God Nodes (most connected - your core abstractions)
 1. `cn()` - 133 edges
 2. `Laravel 13 Testing — Pest PHP 4 & PHPUnit 12 — Complete Guide` - 47 edges
-3. `Controller` - 40 edges
-4. `AppUser` - 40 edges
-5. `TestCase` - 30 edges
+3. `AppUser` - 40 edges
+4. `Controller` - 34 edges
+5. `TestCase` - 31 edges
 6. `Spatie Laravel & PHP Guidelines (Reference)` - 19 edges
 7. `peso()` - 16 edges
 8. `Laravel OWASP Security — Full Compiled Reference` - 16 edges
@@ -348,35 +344,35 @@
 ## Surprising Connections (you probably didn't know these)
 - `useDeviceCategory()` --references--> `react`  [EXTRACTED]
   resources/js/components/client-management/components/fullscreen-image-modal.tsx → package.json
+- `ToggleGroupItem()` --references--> `react`  [EXTRACTED]
+  resources/js/components/ui/toggle-group.tsx → package.json
+- `SidebarMenuSkeleton()` --references--> `react`  [EXTRACTED]
+  resources/js/components/ui/sidebar.tsx → package.json
 - `SidebarProvider()` --references--> `react`  [EXTRACTED]
   resources/js/components/ui/sidebar.tsx → package.json
 - `useSidebar()` --references--> `react`  [EXTRACTED]
   resources/js/components/ui/sidebar.tsx → package.json
-- `SidebarMenuSkeleton()` --references--> `react`  [EXTRACTED]
-  resources/js/components/ui/sidebar.tsx → package.json
-- `ToggleGroupItem()` --references--> `react`  [EXTRACTED]
-  resources/js/components/ui/toggle-group.tsx → package.json
 
 ## Import Cycles
 - None detected.
 
-## Communities (358 total, 150 thin omitted)
+## Communities (354 total, 149 thin omitted)
 
 ### Community 0 - "capture-wizards.tsx"
-Cohesion: 0.17
-Nodes (11): PayslipModal(), PayStep, PrcBody(), PrcModal(), PrcStep, ACCEPT, PhotoMode, PhotoSlot() (+3 more)
+Cohesion: 0.21
+Nodes (9): PayStep, PrcBody(), PrcStep, ACCEPT, PhotoMode, PhotoSlot(), Props, StepHeading() (+1 more)
 
 ### Community 1 - "TestCase"
 Cohesion: 0.20
 Nodes (3): Illuminate\Foundation\Testing\TestCase, PasswordUpdateTest, TestCase
 
 ### Community 2 - "products-management.tsx"
-Cohesion: 0.11
-Nodes (24): Drawer(), PageBanner(), Badge(), badgeVariants, Command(), CommandEmpty(), CommandGroup(), CommandInput() (+16 more)
+Cohesion: 0.07
+Nodes (46): Switch(), UnitSwitch(), Badge(), badgeVariants, Command(), CommandEmpty(), CommandGroup(), CommandInput() (+38 more)
 
 ### Community 3 - "ProductController"
-Cohesion: 0.10
-Nodes (5): ProductController, WlnProduct, WlnTags, WlnTagSummary, WlnType
+Cohesion: 0.07
+Nodes (12): ProductController, VWeb_Account, VWebAmortsched, VWebLnled, WlnActive, WlnDisplay, WlnProduct, WlnSettings (+4 more)
 
 ### Community 4 - "devDependencies"
 Cohesion: 0.05
@@ -387,52 +383,52 @@ Cohesion: 0.06
 Nodes (25): PayslipFileRow(), Props, PRCFileRow(), Props, CameraCaptureBox(), CameraCaptureBoxProps, FocusCapability, hasFocusMode() (+17 more)
 
 ### Community 6 - "delete-user.tsx"
-Cohesion: 0.11
-Nodes (23): InputError(), EmailModal(), EmailModalProps, PasswordModal(), PasswordModalProps, emitToasts(), showToast(), Button() (+15 more)
+Cohesion: 0.10
+Nodes (25): InputError(), EmailModal(), EmailModalProps, PasswordModal(), PasswordModalProps, emitToasts(), showToast(), Button() (+17 more)
 
 ### Community 7 - "use-appearance.tsx"
-Cohesion: 0.08
-Nodes (21): queryClient, AppearanceToggleDropdown(), AppearanceToggleTab(), InstallEvent, PERKS, MobileFab(), Toaster(), ThemeToggle() (+13 more)
+Cohesion: 0.06
+Nodes (24): queryClient, AppLogoIcon(), AppearanceToggleDropdown(), AppearanceToggleTab(), InstallEvent, PERKS, MobileFab(), Toaster() (+16 more)
 
 ### Community 8 - "sidebar.tsx"
-Cohesion: 0.09
-Nodes (31): AppLogo(), adminNavItems, AuthUser, clientNavItems, SharedPageProps, NavMain(), NavUser(), Sidebar() (+23 more)
+Cohesion: 0.10
+Nodes (33): react, react, adminNavItems, AuthUser, clientNavItems, SharedPageProps, NavMain(), NavUser() (+25 more)
 
 ### Community 9 - "cn"
-Cohesion: 0.09
-Nodes (26): Icon(), IconProps, LinkProps, TextLink(), Alert(), AlertDescription(), AlertTitle(), alertVariants (+18 more)
+Cohesion: 0.08
+Nodes (37): AppHeader(), LinkProps, TextLink(), Alert(), AlertDescription(), AlertTitle(), alertVariants, Card() (+29 more)
 
 ### Community 10 - "app-header.tsx"
-Cohesion: 0.09
-Nodes (30): AppHeader(), AppHeaderProps, mainNavItems, rightNavItems, Avatar(), AvatarFallback(), AvatarImage(), NavigationMenu() (+22 more)
+Cohesion: 0.10
+Nodes (23): AppHeaderProps, mainNavItems, rightNavItems, AppLogo(), Icon(), IconProps, Avatar(), AvatarFallback() (+15 more)
 
 ### Community 11 - "Laravel OWASP Security — Full Compiled Reference"
 Cohesion: 0.04
 Nodes (48): Additional Checks, Checklist, Checklist, Checklist, Checklist, Checklist, Checklist, Checklist (+40 more)
 
 ### Community 12 - "Controller"
-Cohesion: 0.09
-Nodes (13): ConfirmablePasswordController, EmailVerificationPromptController, PasswordResetLinkController, Controller, LoanCalculatorController, SavingsController, PasswordController, WlnActiveController (+5 more)
+Cohesion: 0.08
+Nodes (15): AuthenticatedSessionController, ConfirmablePasswordController, PasswordResetLinkController, RegisteredUserController, Controller, LoanCalculatorController, SavingsController, PasswordController (+7 more)
 
 ### Community 13 - "ui.tsx"
-Cohesion: 0.09
-Nodes (26): Badge(), badgeTone, fdate(), LoadImg(), Pager(), Panel(), SkelList(), SkelRows() (+18 more)
+Cohesion: 0.10
+Nodes (24): badgeTone, Drawer(), fdate(), LoadImg(), NumPager(), Pager(), SkelList(), SkelRows() (+16 more)
 
 ### Community 14 - "AppUser"
-Cohesion: 0.09
-Nodes (8): UserRejectionController, AppUser, Request, Illuminate\Database\Eloquent\Relations\BelongsToMany, Illuminate\Database\Eloquent\Relations\HasMany, Illuminate\Foundation\Auth\User, Illuminate\Notifications\Notifiable, self
+Cohesion: 0.06
+Nodes (14): ClientManagementController, UserRejectionController, AppUser, Request, BorrowerClassOverride, RejectionReason, WSalaryRecord, BorrowerClass (+6 more)
 
 ### Community 15 - "transaction-show.tsx"
 Cohesion: 0.14
-Nodes (20): dayNo(), DueBadge(), dueInfo(), paidPct(), RowState, today(), fdateLong(), peso() (+12 more)
+Nodes (19): dayNo(), DueBadge(), dueInfo(), paidPct(), RowState, today(), fdateLong(), csv() (+11 more)
 
 ### Community 16 - "client-management.tsx"
-Cohesion: 0.10
-Nodes (32): ListHeading(), Metric(), QueueItem, ReviewSummary(), NumPager(), riseStyle(), Tabs(), useTable() (+24 more)
+Cohesion: 0.14
+Nodes (20): ListHeading(), Metric(), QueueItem, ReviewSummary(), riseStyle(), useTable(), useToast(), AdminDashboard() (+12 more)
 
 ### Community 17 - "dropdown-menu.tsx"
-Cohesion: 0.16
-Nodes (13): DropdownMenu(), DropdownMenuCheckboxItem(), DropdownMenuContent(), DropdownMenuGroup(), DropdownMenuItem(), DropdownMenuLabel(), DropdownMenuRadioItem(), DropdownMenuSeparator() (+5 more)
+Cohesion: 0.14
+Nodes (14): DropdownMenu(), DropdownMenuCheckboxItem(), DropdownMenuContent(), DropdownMenuGroup(), DropdownMenuItem(), DropdownMenuLabel(), DropdownMenuRadioItem(), DropdownMenuSeparator() (+6 more)
 
 ### Community 18 - "compilerOptions"
 Cohesion: 0.09
@@ -455,31 +451,27 @@ Cohesion: 0.15
 Nodes (12): AppContent(), AppContentProps, AppShell(), AppShellProps, AppSidebar(), admin, client, Item (+4 more)
 
 ### Community 23 - "Illuminate\Http\RedirectResponse"
-Cohesion: 0.11
-Nodes (9): ClientManagementController, AuthenticatedSessionController, EmailVerificationNotificationController, VerifyEmailController, RejectionReason, WSalaryRecord, BorrowerClass, Illuminate\Foundation\Auth\EmailVerificationRequest (+1 more)
+Cohesion: 0.26
+Nodes (11): PageBanner(), classBadge(), ClientManagement(), date(), docsOf(), ini(), php(), Props (+3 more)
 
 ### Community 24 - "react"
-Cohesion: 0.27
-Nodes (8): react, react, SidebarMenuSkeleton(), ToggleGroup(), ToggleGroupContext, ToggleGroupItem(), Toggle(), toggleVariants
+Cohesion: 0.22
+Nodes (4): Badge(), Panel(), AppLayoutProps, breadcrumbs
 
 ### Community 25 - ".store"
-Cohesion: 0.22
-Nodes (4): RegisteredUserController, WmasterLookupController, Wmaster, Illuminate\Database\Eloquent\Relations\HasOne
+Cohesion: 0.28
+Nodes (3): WmasterLookupController, Wmaster, Illuminate\Database\Eloquent\Relations\HasOne
 
 ### Community 26 - "LoanTransactionController"
 Cohesion: 0.29
 Nodes (3): LoanTransactionController, RecentTransactionController, Illuminate\Http\JsonResponse
 
 ### Community 27 - "profile.tsx"
-Cohesion: 0.20
-Nodes (10): Modal(), Props, CLASSES, ClassInfoButton(), classReason(), classTone, btn, breadcrumbs (+2 more)
-
-### Community 28 - "auth-simple-layout.tsx"
-Cohesion: 0.27
-Nodes (4): AppLogoIcon(), AuthLayoutProps, AuthSimpleLayout(), AuthLayoutProps
+Cohesion: 0.19
+Nodes (11): Modal(), Props, CLASSES, ClassInfoButton(), classReason(), classTone, btn, peso() (+3 more)
 
 ### Community 30 - "Illuminate\Database\Seeder"
-Cohesion: 0.21
+Cohesion: 0.19
 Nodes (5): AdminUserSeeder, DatabaseSeeder, ReasonListSeeder, WlnDisplaySeeder, Illuminate\Database\Seeder
 
 ### Community 31 - "breadcrumbs.tsx"
@@ -515,8 +507,8 @@ Cohesion: 0.18
 Nodes (10): Auth, BreadcrumbItem, NavGroup, NavItem, PageProps, PendingUser, RegistrationStatus, RejectionReason (+2 more)
 
 ### Community 39 - "app-layout.tsx"
-Cohesion: 0.16
-Nodes (8): AppLayoutProps, Flow, label(), LABELS, month(), SavingsTransactionPage(), Sort, Transaction
+Cohesion: 0.24
+Nodes (7): Flow, label(), LABELS, month(), SavingsTransactionPage(), Sort, Transaction
 
 ### Community 40 - "ErrorBoundary"
 Cohesion: 0.20
@@ -586,10 +578,6 @@ Nodes (3): keywords, framework, laravel
 Cohesion: 0.07
 Nodes (26): 1. Page Components (CRITICAL), 1. Type-Safe Page Components, 2. Form Handling with useForm, 2. Forms & Validation (CRITICAL), 3. Navigation (CRITICAL-HIGH), 3. Navigation with Link, 4. Programmatic Navigation, 4. Shared Data (CRITICAL-HIGH) (+18 more)
 
-### Community 155 - "calculator.tsx"
-Cohesion: 0.16
-Nodes (22): computeLoan(), firstDeduction(), inUnit(), LoanMode, LoanProduct, PERIOD_DAYS, snapTerm(), TermUnit (+14 more)
-
 ### Community 156 - "What You Must Do When Invoked"
 Cohesion: 0.08
 Nodes (24): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Part A - Structural extraction for code files (+16 more)
@@ -605,10 +593,6 @@ Nodes (23): 1. Page Components (CRITICAL), 2. Forms & Validation (CRITICAL), 3. 
 ### Community 159 - "Laravel 13 Testing — Pest PHP 4 & PHPUnit 12"
 Cohesion: 0.09
 Nodes (22): 1. HTTP & Feature Tests (CRITICAL), 2. Model Factories (CRITICAL), 3. Database Assertions (HIGH), 4. Faking Services (HIGH), 5. Authentication Testing (HIGH), 6. Test Organisation Patterns (MEDIUM), Core assertions (identical in both frameworks), Essential Patterns (+14 more)
-
-### Community 160 - "Illuminate\Database\Eloquent\Model"
-Cohesion: 0.13
-Nodes (9): BorrowerClassOverride, VWeb_Account, VWebAmortsched, VWebLnled, WlnActive, WlnDisplay, WlnSettings, Illuminate\Database\Eloquent\Model (+1 more)
 
 ### Community 161 - "Spatie Version Control Guidelines"
 Cohesion: 0.11
@@ -631,8 +615,8 @@ Cohesion: 0.13
 Nodes (14): 1. Eliminating Waterfalls (CRITICAL), 2. Bundle Size Optimization (CRITICAL), 3. Server-Side Performance (HIGH), 4. Client-Side Data Fetching (MEDIUM-HIGH), 5. Re-render Optimization (MEDIUM), 6. Rendering Performance (MEDIUM), 7. JavaScript Performance (LOW-MEDIUM), 8. Advanced Patterns (LOW) (+6 more)
 
 ### Community 166 - "login.tsx"
-Cohesion: 0.21
-Nodes (7): PasswordField(), FieldProps, emailError(), Login(), passwordError(), Key, Props
+Cohesion: 0.20
+Nodes (9): AuthCard(), Props, PasswordField(), FieldProps, emailError(), Login(), passwordError(), Key (+1 more)
 
 ### Community 167 - "Spatie JavaScript Guidelines"
 Cohesion: 0.14
@@ -651,8 +635,8 @@ Cohesion: 0.15
 Nodes (12): 0. Goal, 1. Brand palette (sampled from the logo `Header.png`), 2. Tokens, 3. Rules for components, 4. Theme switching (one shared behavior), 5. Migration steps, 6. Verification checklist, 7. Out of scope (+4 more)
 
 ### Community 171 - "primary-button.tsx"
-Cohesion: 0.22
-Nodes (7): AuthCard(), Props, Props, SecondaryButton(), BtnSpinner(), emailError(), ForgotPassword()
+Cohesion: 0.29
+Nodes (5): Props, SecondaryButton(), BtnSpinner(), emailError(), ForgotPassword()
 
 ### Community 172 - "sec-xss-react-inertia.md"
 Cohesion: 0.17
@@ -727,7 +711,7 @@ Cohesion: 0.20
 Nodes (9): 1. Eliminating Waterfalls (async), 2. Bundle Size Optimization (bundle), 3. Server-Side Performance (server), 4. Client-Side Data Fetching (client), 5. Re-render Optimization (rerender), 6. Rendering Performance (rendering), 7. JavaScript Performance (js), 8. Advanced Patterns (advanced) (+1 more)
 
 ### Community 190 - "Illuminate\Foundation\Testing\RefreshDatabase"
-Cohesion: 0.24
+Cohesion: 0.28
 Nodes (3): Illuminate\Foundation\Testing\RefreshDatabase, DashboardTest, ExampleTest
 
 ### Community 191 - "graphify reference: extra exports and benchmark"
@@ -747,8 +731,8 @@ Cohesion: 0.22
 Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7a - FalkorDB export (only if --falkordb or --falkordb-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
 
 ### Community 195 - "register.tsx"
-Cohesion: 0.31
-Nodes (7): Props, UploadRow(), Acct, getJson(), Props, Register(), STEP1_FIELDS
+Cohesion: 0.24
+Nodes (9): PayslipModal(), PrcModal(), Props, UploadRow(), Acct, getJson(), Props, Register() (+1 more)
 
 ### Community 196 - "sec-injection-prevention.md"
 Cohesion: 0.25
@@ -1031,24 +1015,24 @@ Cohesion: 0.67
 Nodes (3): Framework Detection, References, Syntax Comparison
 
 ## Knowledge Gaps
-- **1121 isolated node(s):** `@playwright/mcp`, `@upstash/context7-mcp`, `$schema`, `style`, `rsc` (+1116 more)
+- **1120 isolated node(s):** `@playwright/mcp`, `@upstash/context7-mcp`, `$schema`, `style`, `rsc` (+1115 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **150 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **149 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `cn()` connect `cn` to `products-management.tsx`, `delete-user.tsx`, `use-appearance.tsx`, `sidebar.tsx`, `app-header.tsx`, `ui.tsx`, `dropdown-menu.tsx`, `app-sidebar-layout.tsx`, `react`, `breadcrumbs.tsx`?**
-  _High betweenness centrality (0.043) - this node is a cross-community bridge._
-- **Why does `react` connect `react` to `sidebar.tsx`, `dependencies`, `fullscreen-image-modal.tsx`?**
-  _High betweenness centrality (0.022) - this node is a cross-community bridge._
-- **Why does `dependencies` connect `dependencies` to `devDependencies`, `react`, `@tailwindcss/forms`, `concurrently`, `framer-motion`, `globals`, `@headlessui/react`, `@inertiajs/react`, `lucide-react`, `@radix-ui/react-avatar`, `clsx`, `@radix-ui/react-checkbox`, `@radix-ui/react-collapsible`, `@radix-ui/react-dialog`, `@radix-ui/react-label`, `@radix-ui/react-navigation-menu`, `@radix-ui/react-popover`, `@radix-ui/react-select`, `@radix-ui/react-separator`, `@radix-ui/react-slot`, `@radix-ui/react-toggle`, `@radix-ui/react-toggle-group`, `@radix-ui/react-tooltip`, `react-dom`, `react-easy-crop`, `react-number-format`, `react-webcam`, `tailwind-merge`, `tailwindcss`, `tailwindcss-animate`, `@tailwindcss/vite`, `@tanstack/react-query`, `@tanstack/react-query-devtools`, `@types/react-webcam`, `typescript`, `vite`, `@vitejs/plugin-react`, `ziggy-js`?**
+- **Why does `cn()` connect `cn` to `products-management.tsx`, `delete-user.tsx`, `use-appearance.tsx`, `sidebar.tsx`, `app-header.tsx`, `ui.tsx`, `dropdown-menu.tsx`, `app-sidebar-layout.tsx`, `breadcrumbs.tsx`?**
+  _High betweenness centrality (0.042) - this node is a cross-community bridge._
+- **Why does `react` connect `sidebar.tsx` to `cn`, `dependencies`, `fullscreen-image-modal.tsx`?**
   _High betweenness centrality (0.019) - this node is a cross-community bridge._
+- **Why does `dependencies` connect `dependencies` to `devDependencies`, `sidebar.tsx`, `@tailwindcss/forms`, `concurrently`, `framer-motion`, `globals`, `@headlessui/react`, `@inertiajs/react`, `lucide-react`, `@radix-ui/react-avatar`, `clsx`, `@radix-ui/react-checkbox`, `@radix-ui/react-collapsible`, `@radix-ui/react-dialog`, `@radix-ui/react-label`, `@radix-ui/react-navigation-menu`, `@radix-ui/react-popover`, `@radix-ui/react-select`, `@radix-ui/react-separator`, `@radix-ui/react-slot`, `@radix-ui/react-toggle`, `@radix-ui/react-toggle-group`, `@radix-ui/react-tooltip`, `react-dom`, `react-easy-crop`, `react-number-format`, `react-webcam`, `tailwind-merge`, `tailwindcss`, `tailwindcss-animate`, `@tailwindcss/vite`, `@tanstack/react-query`, `@tanstack/react-query-devtools`, `@types/react-webcam`, `typescript`, `vite`, `@vitejs/plugin-react`, `ziggy-js`?**
+  _High betweenness centrality (0.019) - this node is a cross-community bridge._
+- **Are the 15 inferred relationships involving `AppUser` (e.g. with `.clients()` and `.events()`) actually correct?**
+  _`AppUser` has 15 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `@playwright/mcp`, `@upstash/context7-mcp`, `$schema` to the rest of the system?**
-  _1121 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _1120 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `products-management.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.10574712643678161 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06818181818181818 - nodes in this community are weakly interconnected._
 - **Should `ProductController` be split into smaller, more focused modules?**
-  _Cohesion score 0.1028225806451613 - nodes in this community are weakly interconnected._
-- **Should `devDependencies` be split into smaller, more focused modules?**
-  _Cohesion score 0.045454545454545456 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07092198581560284 - nodes in this community are weakly interconnected._

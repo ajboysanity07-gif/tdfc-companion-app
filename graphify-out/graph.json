@@ -94,8 +94,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_http_controllers_admin_clientmanagementcontroller",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "clientmanagementcontroller.php"
     },
     {
@@ -105,8 +105,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "app_http_controllers_admin_clientmanagementcontroller_clientmanagementcontroller",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "clientmanagementcontroller"
     },
     {
@@ -116,8 +116,8 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "app_http_controllers_admin_clientmanagementcontroller_clientmanagementcontroller_index",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".index()"
     },
     {
@@ -127,8 +127,8 @@
       "source_location": "L102",
       "_origin": "ast",
       "id": "app_http_controllers_admin_clientmanagementcontroller_clientmanagementcontroller_approve",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".approve()"
     },
     {
@@ -138,8 +138,8 @@
       "source_location": "L148",
       "_origin": "ast",
       "id": "app_http_controllers_admin_clientmanagementcontroller_clientmanagementcontroller_reject",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".reject()"
     },
     {
@@ -149,8 +149,8 @@
       "source_location": "L199",
       "_origin": "ast",
       "id": "app_http_controllers_admin_clientmanagementcontroller_clientmanagementcontroller_updateborrowerclass",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".updateborrowerclass()"
     },
     {
@@ -160,8 +160,8 @@
       "source_location": "L238",
       "_origin": "ast",
       "id": "app_http_controllers_admin_clientmanagementcontroller_clientmanagementcontroller_updatesalary",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".updatesalary()"
     },
     {
@@ -391,8 +391,8 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "app_http_controllers_auth_authenticatedsessioncontroller_authenticatedsessioncontroller",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 12,
+      "community_name": "Controller",
       "norm_label": "authenticatedsessioncontroller"
     },
     {
@@ -402,8 +402,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_http_controllers_auth_authenticatedsessioncontroller_authenticatedsessioncontroller_create",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 12,
+      "community_name": "Controller",
       "norm_label": ".create()"
     },
     {
@@ -413,8 +413,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_http_controllers_auth_authenticatedsessioncontroller_authenticatedsessioncontroller_store",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 12,
+      "community_name": "Controller",
       "norm_label": ".store()"
     },
     {
@@ -424,8 +424,8 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "app_http_controllers_auth_authenticatedsessioncontroller_authenticatedsessioncontroller_destroy",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 12,
+      "community_name": "Controller",
       "norm_label": ".destroy()"
     },
     {
@@ -471,72 +471,6 @@
       "community": 12,
       "community_name": "Controller",
       "norm_label": ".store()"
-    },
-    {
-      "label": "EmailVerificationNotificationController.php",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_emailverificationnotificationcontroller",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
-      "norm_label": "emailverificationnotificationcontroller.php"
-    },
-    {
-      "label": "EmailVerificationNotificationController",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
-      "norm_label": "emailverificationnotificationcontroller"
-    },
-    {
-      "label": ".store()",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller_store",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
-      "norm_label": ".store()"
-    },
-    {
-      "label": "EmailVerificationPromptController.php",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_emailverificationpromptcontroller",
-      "community": 12,
-      "community_name": "Controller",
-      "norm_label": "emailverificationpromptcontroller.php"
-    },
-    {
-      "label": "EmailVerificationPromptController",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller",
-      "community": 12,
-      "community_name": "Controller",
-      "norm_label": "emailverificationpromptcontroller"
-    },
-    {
-      "label": ".__invoke()",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller_invoke",
-      "community": 12,
-      "community_name": "Controller",
-      "norm_label": ".__invoke()"
     },
     {
       "label": "NewPasswordController.php",
@@ -644,8 +578,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_http_controllers_auth_registeredusercontroller_registeredusercontroller",
-      "community": 25,
-      "community_name": ".store",
+      "community": 12,
+      "community_name": "Controller",
       "norm_label": "registeredusercontroller"
     },
     {
@@ -655,8 +589,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "app_http_controllers_auth_registeredusercontroller_registeredusercontroller_create",
-      "community": 25,
-      "community_name": ".store",
+      "community": 12,
+      "community_name": "Controller",
       "norm_label": ".create()"
     },
     {
@@ -669,39 +603,6 @@
       "community": 25,
       "community_name": ".store",
       "norm_label": ".store()"
-    },
-    {
-      "label": "VerifyEmailController.php",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_verifyemailcontroller",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
-      "norm_label": "verifyemailcontroller.php"
-    },
-    {
-      "label": "VerifyEmailController",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
-      "norm_label": "verifyemailcontroller"
-    },
-    {
-      "label": ".__invoke()",
-      "file_type": "code",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller_invoke",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
-      "norm_label": ".__invoke()"
     },
     {
       "label": "Controller.php",
@@ -798,8 +699,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_http_controllers_loancalculatorcontroller_loancalculatorcontroller_invoke",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 12,
+      "community_name": "Controller",
       "norm_label": ".__invoke()"
     },
     {
@@ -1125,7 +1026,7 @@
       "label": ".destroy()",
       "file_type": "code",
       "source_file": "app/Http/Controllers/Settings/ProfileController.php",
-      "source_location": "L141",
+      "source_location": "L132",
       "_origin": "ast",
       "id": "app_http_controllers_settings_profilecontroller_profilecontroller_destroy",
       "community": 20,
@@ -1810,8 +1711,8 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "app_models_appuser_appuser_wmaster",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".wmaster()"
     },
     {
@@ -1942,8 +1843,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_borrowerclassoverride",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "borrowerclassoverride.php"
     },
     {
@@ -1953,8 +1854,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_models_borrowerclassoverride_borrowerclassoverride",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "borrowerclassoverride"
     },
     {
@@ -1964,8 +1865,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_models_borrowerclassoverride_borrowerclassoverride_user",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".user()"
     },
     {
@@ -1975,8 +1876,8 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "app_models_borrowerclassoverride_borrowerclassoverride_changedby",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".changedby()"
     },
     {
@@ -1997,8 +1898,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_models_rejectionreason_rejectionreason",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "rejectionreason"
     },
     {
@@ -2008,8 +1909,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_models_rejectionreason_rejectionreason_users",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".users()"
     },
     {
@@ -2019,8 +1920,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_vwebamortsched",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "vwebamortsched.php"
     },
     {
@@ -2030,8 +1931,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_models_vwebamortsched_vwebamortsched",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "vwebamortsched"
     },
     {
@@ -2041,8 +1942,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_vweblnled",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "vweblnled.php"
     },
     {
@@ -2052,8 +1953,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_models_vweblnled_vweblnled",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "vweblnled"
     },
     {
@@ -2063,8 +1964,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_vweb_account",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "vweb_account.php"
     },
     {
@@ -2074,8 +1975,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_models_vweb_account_vweb_account",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "vweb_account"
     },
     {
@@ -2085,8 +1986,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_wsalaryrecord",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "wsalaryrecord.php"
     },
     {
@@ -2096,8 +1997,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_models_wsalaryrecord_wsalaryrecord",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "wsalaryrecord"
     },
     {
@@ -2107,8 +2008,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_wlnactive",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "wlnactive.php"
     },
     {
@@ -2118,8 +2019,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_models_wlnactive_wlnactive",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "wlnactive"
     },
     {
@@ -2129,8 +2030,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_models_wlnactive_wlnactive_type",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": ".type()"
     },
     {
@@ -2140,8 +2041,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_wlndisplay",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "wlndisplay.php"
     },
     {
@@ -2151,8 +2052,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_models_wlndisplay_wlndisplay",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "wlndisplay"
     },
     {
@@ -2162,8 +2063,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "app_models_wlndisplay_wlndisplay_type",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": ".type()"
     },
     {
@@ -2217,8 +2118,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_models_wlnsettings",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "wlnsettings.php"
     },
     {
@@ -2228,8 +2129,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_models_wlnsettings_wlnsettings",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "wlnsettings"
     },
     {
@@ -2239,8 +2140,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_models_wlnsettings_wlnsettings_type",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": ".type()"
     },
     {
@@ -2503,8 +2404,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_services_borrowerclass",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "borrowerclass.php"
     },
     {
@@ -2514,8 +2415,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_services_borrowerclass_borrowerclass",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "borrowerclass"
     },
     {
@@ -2525,8 +2426,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_services_borrowerclass_borrowerclass_for",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".for()"
     },
     {
@@ -5847,8 +5748,8 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "package_dependencies_react",
-      "community": 24,
-      "community_name": "react",
+      "community": 8,
+      "community_name": "sidebar.tsx",
       "norm_label": "react"
     },
     {
@@ -5858,8 +5759,8 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "react",
-      "community": 24,
-      "community_name": "react",
+      "community": 8,
+      "community_name": "sidebar.tsx",
       "norm_label": "react"
     },
     {
@@ -6287,8 +6188,8 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "resources_js_components_app_header_appheader",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "appheader()"
     },
     {
@@ -6298,8 +6199,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_app_logo_icon",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "app-logo-icon.tsx"
     },
     {
@@ -6309,8 +6210,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "resources_js_components_app_logo_icon_applogoicon",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "applogoicon()"
     },
     {
@@ -6320,8 +6221,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_app_logo",
-      "community": 8,
-      "community_name": "sidebar.tsx",
+      "community": 10,
+      "community_name": "app-header.tsx",
       "norm_label": "app-logo.tsx"
     },
     {
@@ -6331,8 +6232,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_app_logo_applogo",
-      "community": 8,
-      "community_name": "sidebar.tsx",
+      "community": 10,
+      "community_name": "app-header.tsx",
       "norm_label": "applogo()"
     },
     {
@@ -6507,8 +6408,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_auth_auth_card",
-      "community": 171,
-      "community_name": "primary-button.tsx",
+      "community": 166,
+      "community_name": "login.tsx",
       "norm_label": "auth/auth-card.tsx"
     },
     {
@@ -6518,8 +6419,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "resources_js_components_auth_auth_card_props",
-      "community": 171,
-      "community_name": "primary-button.tsx",
+      "community": 166,
+      "community_name": "login.tsx",
       "norm_label": "props"
     },
     {
@@ -6529,8 +6430,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "resources_js_components_auth_auth_card_authcard",
-      "community": 171,
-      "community_name": "primary-button.tsx",
+      "community": 166,
+      "community_name": "login.tsx",
       "norm_label": "authcard()"
     },
     {
@@ -6595,8 +6496,8 @@
       "source_location": "L150",
       "_origin": "ast",
       "id": "resources_js_components_auth_capture_wizards_prcmodal",
-      "community": 0,
-      "community_name": "capture-wizards.tsx",
+      "community": 195,
+      "community_name": "register.tsx",
       "norm_label": "prcmodal()"
     },
     {
@@ -6628,8 +6529,8 @@
       "source_location": "L224",
       "_origin": "ast",
       "id": "resources_js_components_auth_capture_wizards_payslipmodal",
-      "community": 0,
-      "community_name": "capture-wizards.tsx",
+      "community": 195,
+      "community_name": "register.tsx",
       "norm_label": "payslipmodal()"
     },
     {
@@ -7508,8 +7409,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_icon",
-      "community": 9,
-      "community_name": "cn",
+      "community": 10,
+      "community_name": "app-header.tsx",
       "norm_label": "components/icon.tsx"
     },
     {
@@ -7519,8 +7420,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "resources_js_components_icon_iconprops",
-      "community": 9,
-      "community_name": "cn",
+      "community": 10,
+      "community_name": "app-header.tsx",
       "norm_label": "iconprops"
     },
     {
@@ -7530,8 +7431,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "resources_js_components_icon_icon",
-      "community": 9,
-      "community_name": "cn",
+      "community": 10,
+      "community_name": "app-header.tsx",
       "norm_label": "icon()"
     },
     {
@@ -7805,8 +7706,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_nav_user",
-      "community": 17,
-      "community_name": "dropdown-menu.tsx",
+      "community": 8,
+      "community_name": "sidebar.tsx",
       "norm_label": "nav-user.tsx"
     },
     {
@@ -8102,8 +8003,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_peso",
-      "community": 15,
-      "community_name": "transaction-show.tsx",
+      "community": 27,
+      "community_name": "profile.tsx",
       "norm_label": "peso()"
     },
     {
@@ -8135,8 +8036,8 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_panel",
-      "community": 13,
-      "community_name": "ui.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "panel()"
     },
     {
@@ -8157,8 +8058,8 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_badge",
-      "community": 13,
-      "community_name": "ui.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "badge()"
     },
     {
@@ -8245,8 +8146,8 @@
       "source_location": "L109",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_pagebanner",
-      "community": 2,
-      "community_name": "products-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "pagebanner()"
     },
     {
@@ -8256,8 +8157,8 @@
       "source_location": "L119",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_tabs",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 13,
+      "community_name": "ui.tsx",
       "norm_label": "tabs()"
     },
     {
@@ -8267,8 +8168,8 @@
       "source_location": "L156",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_switch",
-      "community": 13,
-      "community_name": "ui.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "switch()"
     },
     {
@@ -8278,8 +8179,8 @@
       "source_location": "L169",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_unitswitch",
-      "community": 13,
-      "community_name": "ui.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "unitswitch()"
     },
     {
@@ -8333,8 +8234,8 @@
       "source_location": "L270",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_numpager",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 13,
+      "community_name": "ui.tsx",
       "norm_label": "numpager()"
     },
     {
@@ -8344,8 +8245,8 @@
       "source_location": "L302",
       "_origin": "ast",
       "id": "resources_js_components_tdfc_ui_drawer",
-      "community": 2,
-      "community_name": "products-management.tsx",
+      "community": 13,
+      "community_name": "ui.tsx",
       "norm_label": "drawer()"
     },
     {
@@ -9730,8 +9631,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigation-menu.tsx"
     },
     {
@@ -9741,8 +9642,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenu",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenu()"
     },
     {
@@ -9752,8 +9653,8 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenulist",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenulist()"
     },
     {
@@ -9763,8 +9664,8 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenuitem",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenuitem()"
     },
     {
@@ -9774,8 +9675,8 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenutriggerstyle",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenutriggerstyle"
     },
     {
@@ -9785,8 +9686,8 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenutrigger",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenutrigger()"
     },
     {
@@ -9796,8 +9697,8 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenucontent",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenucontent()"
     },
     {
@@ -9807,8 +9708,8 @@
       "source_location": "L102",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenuviewport",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenuviewport()"
     },
     {
@@ -9818,8 +9719,8 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenulink",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenulink()"
     },
     {
@@ -9829,8 +9730,8 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "resources_js_components_ui_navigation_menu_navigationmenuindicator",
-      "community": 10,
-      "community_name": "app-header.tsx",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "navigationmenuindicator()"
     },
     {
@@ -10676,8 +10577,8 @@
       "source_location": "L598",
       "_origin": "ast",
       "id": "resources_js_components_ui_sidebar_sidebarmenuskeleton",
-      "community": 24,
-      "community_name": "react",
+      "community": 8,
+      "community_name": "sidebar.tsx",
       "norm_label": "sidebarmenuskeleton()"
     },
     {
@@ -10742,8 +10643,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_ui_toggle_group",
-      "community": 24,
-      "community_name": "react",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "toggle-group.tsx"
     },
     {
@@ -10753,8 +10654,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "resources_js_components_ui_toggle_group_togglegroupcontext",
-      "community": 24,
-      "community_name": "react",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "togglegroupcontext"
     },
     {
@@ -10764,8 +10665,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "resources_js_components_ui_toggle_group_togglegroup",
-      "community": 24,
-      "community_name": "react",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "togglegroup()"
     },
     {
@@ -10775,8 +10676,8 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "resources_js_components_ui_toggle_group_togglegroupitem",
-      "community": 24,
-      "community_name": "react",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "togglegroupitem()"
     },
     {
@@ -10786,8 +10687,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_components_ui_toggle",
-      "community": 24,
-      "community_name": "react",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "toggle.tsx"
     },
     {
@@ -10797,8 +10698,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "resources_js_components_ui_toggle_togglevariants",
-      "community": 24,
-      "community_name": "react",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "togglevariants"
     },
     {
@@ -10808,8 +10709,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "resources_js_components_ui_toggle_toggle",
-      "community": 24,
-      "community_name": "react",
+      "community": 9,
+      "community_name": "cn",
       "norm_label": "toggle()"
     },
     {
@@ -10918,8 +10819,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "resources_js_components_user_menu_content_usermenucontent",
-      "community": 7,
-      "community_name": "use-appearance.tsx",
+      "community": 17,
+      "community_name": "dropdown-menu.tsx",
       "norm_label": "usermenucontent()"
     },
     {
@@ -11193,8 +11094,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_layouts_app_layout",
-      "community": 39,
-      "community_name": "app-layout.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "app-layout.tsx"
     },
     {
@@ -11204,8 +11105,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "resources_js_layouts_app_layout_applayoutprops",
-      "community": 39,
-      "community_name": "app-layout.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "applayoutprops"
     },
     {
@@ -11259,8 +11160,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_layouts_auth_layout",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "auth-layout.tsx"
     },
     {
@@ -11270,8 +11171,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "resources_js_layouts_auth_layout_authlayout",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "authlayout()"
     },
     {
@@ -11303,8 +11204,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_layouts_auth_auth_simple_layout",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "auth-simple-layout.tsx"
     },
     {
@@ -11314,8 +11215,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "resources_js_layouts_auth_auth_simple_layout_authlayoutprops",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "authlayoutprops"
     },
     {
@@ -11325,8 +11226,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "resources_js_layouts_auth_auth_simple_layout_authsimplelayout",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "authsimplelayout()"
     },
     {
@@ -11336,8 +11237,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_layouts_auth_auth_split_layout",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "auth-split-layout.tsx"
     },
     {
@@ -11347,8 +11248,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "resources_js_layouts_auth_auth_split_layout_authlayoutprops",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "authlayoutprops"
     },
     {
@@ -11358,8 +11259,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "resources_js_layouts_auth_auth_split_layout_authsplitlayout",
-      "community": 28,
-      "community_name": "auth-simple-layout.tsx",
+      "community": 7,
+      "community_name": "use-appearance.tsx",
       "norm_label": "authsplitlayout()"
     },
     {
@@ -11369,8 +11270,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_layouts_authenticated_layout",
-      "community": 39,
-      "community_name": "app-layout.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "authenticated-layout.tsx"
     },
     {
@@ -11380,8 +11281,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "resources_js_layouts_authenticated_layout_authenticatedlayout",
-      "community": 39,
-      "community_name": "app-layout.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "authenticatedlayout()"
     },
     {
@@ -11413,8 +11314,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_layouts_settings_layout",
-      "community": 9,
-      "community_name": "cn",
+      "community": 6,
+      "community_name": "delete-user.tsx",
       "norm_label": "layout.tsx"
     },
     {
@@ -11424,8 +11325,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "resources_js_layouts_settings_layout_tabs",
-      "community": 9,
-      "community_name": "cn",
+      "community": 6,
+      "community_name": "delete-user.tsx",
       "norm_label": "tabs"
     },
     {
@@ -11435,8 +11336,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "resources_js_layouts_settings_layout_settingslayout",
-      "community": 9,
-      "community_name": "cn",
+      "community": 6,
+      "community_name": "delete-user.tsx",
       "norm_label": "settingslayout()"
     },
     {
@@ -11512,8 +11413,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_lib_loan",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "loan.ts"
     },
     {
@@ -11523,8 +11424,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "resources_js_lib_loan_loanmode",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "loanmode"
     },
     {
@@ -11534,8 +11435,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "resources_js_lib_loan_loanproduct",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "loanproduct"
     },
     {
@@ -11545,8 +11446,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "resources_js_lib_loan_period_days",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "period_days"
     },
     {
@@ -11556,8 +11457,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "resources_js_lib_loan_termunit",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "termunit"
     },
     {
@@ -11567,8 +11468,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "resources_js_lib_loan_unit_days",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "unit_days"
     },
     {
@@ -11578,8 +11479,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "resources_js_lib_loan_todays",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "todays()"
     },
     {
@@ -11589,8 +11490,8 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "resources_js_lib_loan_inunit",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "inunit()"
     },
     {
@@ -11600,8 +11501,8 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "resources_js_lib_loan_snapterm",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "snapterm()"
     },
     {
@@ -11611,8 +11512,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "resources_js_lib_loan_round",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "round()"
     },
     {
@@ -11622,8 +11523,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "resources_js_lib_loan_computeloan",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "computeloan()"
     },
     {
@@ -11633,8 +11534,8 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "resources_js_lib_loan_firstdeduction",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "firstdeduction()"
     },
     {
@@ -11666,8 +11567,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "client-management.tsx"
     },
     {
@@ -11677,8 +11578,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_props",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "props"
     },
     {
@@ -11688,8 +11589,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_status",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "status"
     },
     {
@@ -11699,8 +11600,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_tabs",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "tabs"
     },
     {
@@ -11710,8 +11611,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_php",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "php()"
     },
     {
@@ -11721,8 +11622,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_ini",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "ini()"
     },
     {
@@ -11732,8 +11633,8 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_date",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "date()"
     },
     {
@@ -11743,8 +11644,8 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_stat",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "stat()"
     },
     {
@@ -11754,8 +11655,8 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_classbadge",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "classbadge()"
     },
     {
@@ -11765,8 +11666,8 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_docsof",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "docsof()"
     },
     {
@@ -11776,8 +11677,8 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "resources_js_pages_admin_client_management_clientmanagement",
-      "community": 16,
-      "community_name": "client-management.tsx",
+      "community": 23,
+      "community_name": "Illuminate\\Http\\RedirectResponse",
       "norm_label": "clientmanagement()"
     },
     {
@@ -12309,28 +12210,6 @@
       "norm_label": "resetpassword()"
     },
     {
-      "label": "verify-email.tsx",
-      "file_type": "code",
-      "source_file": "resources/js/pages/auth/verify-email.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "resources_js_pages_auth_verify_email",
-      "community": 171,
-      "community_name": "primary-button.tsx",
-      "norm_label": "verify-email.tsx"
-    },
-    {
-      "label": "VerifyEmail()",
-      "file_type": "code",
-      "source_file": "resources/js/pages/auth/verify-email.tsx",
-      "source_location": "L6",
-      "_origin": "ast",
-      "id": "resources_js_pages_auth_verify_email_verifyemail",
-      "community": 171,
-      "community_name": "primary-button.tsx",
-      "norm_label": "verifyemail()"
-    },
-    {
       "label": "customer/dashboard.tsx",
       "file_type": "code",
       "source_file": "resources/js/pages/customer/dashboard.tsx",
@@ -12546,8 +12425,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "calculator.tsx"
     },
     {
@@ -12557,8 +12436,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_product",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "product"
     },
     {
@@ -12568,8 +12447,8 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_term",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "term"
     },
     {
@@ -12579,8 +12458,8 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_maxterm",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "maxterm()"
     },
     {
@@ -12590,8 +12469,8 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_plural",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "plural()"
     },
     {
@@ -12601,8 +12480,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_pesos",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "pesos()"
     },
     {
@@ -12612,8 +12491,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_pct",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "pct()"
     },
     {
@@ -12623,8 +12502,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_nf0",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "nf0"
     },
     {
@@ -12634,8 +12513,8 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_nf2",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "nf2"
     },
     {
@@ -12645,8 +12524,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_fmtam",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "fmtam()"
     },
     {
@@ -12656,8 +12535,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_pill",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "pill()"
     },
     {
@@ -12667,8 +12546,8 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "resources_js_pages_loans_calculator_loancalculator",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "loancalculator()"
     },
     {
@@ -12975,8 +12854,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resources_js_pages_settings_appearance",
-      "community": 13,
-      "community_name": "ui.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "appearance.tsx"
     },
     {
@@ -12986,8 +12865,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "resources_js_pages_settings_appearance_breadcrumbs",
-      "community": 13,
-      "community_name": "ui.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "breadcrumbs"
     },
     {
@@ -12997,8 +12876,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "resources_js_pages_settings_appearance_appearance",
-      "community": 13,
-      "community_name": "ui.tsx",
+      "community": 24,
+      "community_name": "react",
       "norm_label": "appearance()"
     },
     {
@@ -13767,8 +13646,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_feature_auth_registrationtest",
-      "community": 190,
-      "community_name": "Illuminate\\Foundation\\Testing\\RefreshDatabase",
+      "community": 204,
+      "community_name": "RegistrationTest",
       "norm_label": "registrationtest.php"
     },
     {
@@ -13866,8 +13745,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_feature_borrowerclassoverridetest",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "borrowerclassoverridetest.php"
     },
     {
@@ -13910,8 +13789,8 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "tests_feature_borrowerclassoverridetest_borrowerclassoverridetest_test_effective_class_uses_override_then_falls_back_to_detection",
-      "community": 259,
-      "community_name": "BorrowerClassOverrideTest",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": ".test_effective_class_uses_override_then_falls_back_to_detection()"
     },
     {
@@ -14023,6 +13902,17 @@
       "community": 12,
       "community_name": "Controller",
       "norm_label": "savingspagetest.php"
+    },
+    {
+      "label": "SchemaGapsTest.php",
+      "file_type": "code",
+      "source_file": "tests/Feature/SchemaGapsTest.php",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_feature_schemagapstest",
+      "community": 30,
+      "community_name": "Illuminate\\Database\\Seeder",
+      "norm_label": "schemagapstest.php"
     },
     {
       "label": "PasswordUpdateTest.php",
@@ -14251,8 +14141,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tests_js_loan_test",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "loan.test.ts"
     },
     {
@@ -14262,8 +14152,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tests_js_loan_test_sheet",
-      "community": 155,
-      "community_name": "calculator.tsx",
+      "community": 2,
+      "community_name": "products-management.tsx",
       "norm_label": "sheet"
     },
     {
@@ -27005,28 +26895,6 @@
       "norm_label": "for --cluster-only"
     },
     {
-      "label": "AGENTS.md",
-      "file_type": "document",
-      "source_file": "AGENTS.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "agents",
-      "community": 281,
-      "community_name": "AGENTS.md",
-      "norm_label": "agents.md"
-    },
-    {
-      "label": "graphify",
-      "file_type": "document",
-      "source_file": "AGENTS.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "agents_graphify",
-      "community": 281,
-      "community_name": "AGENTS.md",
-      "norm_label": "graphify"
-    },
-    {
       "label": "CLAUDE.md",
       "file_type": "document",
       "source_file": "CLAUDE.md",
@@ -27429,8 +27297,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_http_redirectresponse",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
+      "community": 12,
+      "community_name": "Controller",
       "norm_label": "illuminate\\http\\redirectresponse"
     },
     {
@@ -27465,17 +27333,6 @@
       "community": 29,
       "community_name": "DashboardController",
       "norm_label": "illuminate\\support\\collection"
-    },
-    {
-      "label": "Illuminate\\Foundation\\Auth\\EmailVerificationRequest",
-      "file_type": "code",
-      "source_file": "",
-      "source_location": "",
-      "_origin": "ast",
-      "id": "illuminate_foundation_auth_emailverificationrequest",
-      "community": 23,
-      "community_name": "Illuminate\\Http\\RedirectResponse",
-      "norm_label": "illuminate\\foundation\\auth\\emailverificationrequest"
     },
     {
       "label": "Illuminate\\Http\\JsonResponse",
@@ -27539,8 +27396,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_database_eloquent_relations_belongsto",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 14,
+      "community_name": "AppUser",
       "norm_label": "illuminate\\database\\eloquent\\relations\\belongsto"
     },
     {
@@ -27594,8 +27451,8 @@
       "source_location": "",
       "_origin": "ast",
       "id": "illuminate_database_eloquent_model",
-      "community": 160,
-      "community_name": "Illuminate\\Database\\Eloquent\\Model",
+      "community": 3,
+      "community_name": "ProductController",
       "norm_label": "illuminate\\database\\eloquent\\model"
     },
     {
@@ -29381,252 +29238,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationnotificationcontroller",
-      "target": "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationnotificationcontroller",
-      "target": "app_http_controllers_controller_controller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationnotificationcontroller",
-      "target": "illuminate_http_redirectresponse",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationnotificationcontroller",
-      "target": "illuminate_http_request",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "routes/auth.php",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "routes_auth",
-      "target": "app_http_controllers_auth_emailverificationnotificationcontroller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L14",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller",
-      "target": "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller_store",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "inherits",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller",
-      "target": "app_http_controllers_controller_controller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L14",
-      "weight": 1.0,
-      "context": "return_type",
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller_store",
-      "target": "illuminate_http_redirectresponse",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationNotificationController.php",
-      "source_location": "L14",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller_store",
-      "target": "illuminate_http_request",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller",
-      "target": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller",
-      "target": "app_http_controllers_controller_controller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller",
-      "target": "illuminate_http_redirectresponse",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller",
-      "target": "illuminate_http_request",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller",
-      "target": "config_inertia",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller",
-      "target": "inertia_response",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "routes/auth.php",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "routes_auth",
-      "target": "app_http_controllers_auth_emailverificationpromptcontroller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L16",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller",
-      "target": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller_invoke",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "inherits",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller",
-      "target": "app_http_controllers_controller_controller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L16",
-      "weight": 1.0,
-      "context": "return_type",
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller_invoke",
-      "target": "illuminate_http_redirectresponse",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L16",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller_invoke",
-      "target": "illuminate_http_request",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/EmailVerificationPromptController.php",
-      "source_location": "L16",
-      "weight": 1.0,
-      "context": "return_type",
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller_invoke",
-      "target": "inertia_response",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "app/Http/Controllers/Auth/NewPasswordController.php",
       "source_location": "L11",
       "weight": 1.0,
@@ -29676,7 +29287,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "routes/auth.php",
-      "source_location": "L7",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "routes_auth",
@@ -29804,7 +29415,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "routes/auth.php",
-      "source_location": "L8",
+      "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
       "source": "routes_auth",
@@ -29968,7 +29579,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "routes/auth.php",
-      "source_location": "L9",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "routes_auth",
@@ -30077,111 +29688,6 @@
       "context": "return_type",
       "_origin": "ast",
       "source": "app_http_controllers_auth_registeredusercontroller_registeredusercontroller_store",
-      "target": "illuminate_http_redirectresponse",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_verifyemailcontroller",
-      "target": "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_verifyemailcontroller",
-      "target": "app_http_controllers_controller_controller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_verifyemailcontroller",
-      "target": "illuminate_foundation_auth_emailverificationrequest",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_verifyemailcontroller",
-      "target": "illuminate_http_redirectresponse",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "routes/auth.php",
-      "source_location": "L10",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "routes_auth",
-      "target": "app_http_controllers_auth_verifyemailcontroller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L14",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller",
-      "target": "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller_invoke",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "inherits",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller",
-      "target": "app_http_controllers_controller_controller",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L14",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller_invoke",
-      "target": "illuminate_foundation_auth_emailverificationrequest",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "app/Http/Controllers/Auth/VerifyEmailController.php",
-      "source_location": "L14",
-      "weight": 1.0,
-      "context": "return_type",
-      "_origin": "ast",
-      "source": "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller_invoke",
       "target": "illuminate_http_redirectresponse",
       "confidence_score": 1.0
     },
@@ -31697,7 +31203,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/Http/Controllers/Settings/ProfileController.php",
-      "source_location": "L141",
+      "source_location": "L132",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_http_controllers_settings_profilecontroller_profilecontroller",
@@ -31814,7 +31320,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/Http/Controllers/Settings/ProfileController.php",
-      "source_location": "L133",
+      "source_location": "L124",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_http_controllers_settings_profilecontroller_profilecontroller_update",
@@ -31848,7 +31354,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "app/Http/Controllers/Settings/ProfileController.php",
-      "source_location": "L141",
+      "source_location": "L132",
       "weight": 1.0,
       "context": "return_type",
       "_origin": "ast",
@@ -31860,7 +31366,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "app/Http/Controllers/Settings/ProfileController.php",
-      "source_location": "L141",
+      "source_location": "L132",
       "weight": 1.0,
       "context": "parameter_type",
       "_origin": "ast",
@@ -33660,6 +33166,18 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "database_seeders_reasonlistseeder",
+      "target": "app_models_rejectionreason",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/Feature/SchemaGapsTest.php",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_feature_schemagapstest",
       "target": "app_models_rejectionreason",
       "confidence_score": 1.0
     },
@@ -35572,7 +35090,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "routes/auth.php",
-      "source_location": "L12",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
       "source": "routes_auth",
@@ -36581,6 +36099,18 @@
       "_origin": "ast",
       "source": "database_seeders_databaseseeder",
       "target": "illuminate_database_seeder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/Feature/SchemaGapsTest.php",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_feature_schemagapstest",
+      "target": "database_seeders_databaseseeder",
       "confidence_score": 1.0
     },
     {
@@ -39886,18 +39416,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "resources/js/pages/auth/verify-email.tsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "resources_js_pages_auth_verify_email",
-      "target": "resources_js_components_auth_auth_card",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -39954,18 +39472,6 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_pages_auth_reset_password",
-      "target": "resources_js_components_auth_auth_card_authcard",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "resources/js/pages/auth/verify-email.tsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "resources_js_pages_auth_verify_email",
       "target": "resources_js_components_auth_auth_card_authcard",
       "confidence_score": 1.0
     },
@@ -40963,18 +40469,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "resources/js/pages/auth/verify-email.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "resources_js_pages_auth_verify_email",
-      "target": "resources_js_components_auth_primary_button",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -40983,18 +40477,6 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "resources_js_pages_auth_register",
-      "target": "resources_js_components_auth_primary_button_secondarybutton",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "resources/js/pages/auth/verify-email.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "resources_js_pages_auth_verify_email",
       "target": "resources_js_components_auth_primary_button_secondarybutton",
       "confidence_score": 1.0
     },
@@ -52626,17 +52108,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "resources/js/pages/auth/verify-email.tsx",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "resources_js_pages_auth_verify_email",
-      "target": "resources_js_pages_auth_verify_email_verifyemail",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "resources/js/pages/customer/dashboard.tsx",
       "source_location": "L21",
       "weight": 1.0,
@@ -54495,6 +53966,30 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "tests_feature_savingspagetest",
+      "target": "tests_testcase_testcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/Feature/SchemaGapsTest.php",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_feature_schemagapstest",
+      "target": "illuminate_foundation_testing_refreshdatabase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/Feature/SchemaGapsTest.php",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "tests_feature_schemagapstest",
       "target": "tests_testcase_testcase",
       "confidence_score": 1.0
     },
@@ -65692,17 +65187,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "agents",
-      "target": "agents_graphify",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "CLAUDE.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -66065,5 +65549,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "171ea763b8286e35514b4dbbee103de2157a15bf"
+  "built_at_commit": "3a3dddb204b78ffe0da403737b89c0746f639f23"
 }
