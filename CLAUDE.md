@@ -17,6 +17,23 @@
 - `npm run types`, `npm run build`, `./vendor/bin/pest`
 - `npm run lint` rewrites files (`--fix`); to only check, use `npx eslint <files>`.
 
+## Agents
+Run these project agents (`.claude/agents/`) without being asked, when their trigger applies:
+
+| When | Agent |
+|---|---|
+| Before building a new module or complex feature | `system-architect` |
+| After a significant implementation | `fullstack-reviewer`, `qa-regression` |
+| Database or money logic changed | `sql-data-integrity` (pass it the changed file list) |
+| Authentication, roles or personal data changed, or before a release | `security-auditor` |
+| Significant UI change | `ui-ux-implementation-reviewer` (pass it the page or changed files) |
+| Docker, CI or deployment changed | `devops-deployment` |
+| The user asks to branch, commit, push, open a PR or merge | `git-manager` (pass it the files and the user's own words for any approval) |
+
+- Small fixes (copy, spacing, a one-line change) skip the review agents.
+- This does not permit commits, pushes or merges the user has not asked for.
+- If an agent is not available (for example the current branch lacks its file), do the step yourself and say so.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
