@@ -109,15 +109,6 @@ class ProfileController extends Controller
                 'max:255',
                 Rule::unique('app_user_table', 'email')->ignore($userId, 'user_id'),
             ],
-            'username' => [
-                'sometimes',
-                'string',
-                'min:3',
-                'max:30',
-                'regex:/^[A-Za-z0-9._-]+$/',
-                Rule::unique('app_user_table', 'username')->ignore($userId, 'user_id'),
-            ],
-            'name' => 'sometimes|string|max:255', // Add if you have a name field
         ]);
 
         $updates = collect($validated)

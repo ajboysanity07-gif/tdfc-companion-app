@@ -19,7 +19,7 @@ class ReasonListSeeder extends Seeder
         ];
 
         foreach ($reasons as $reason) {
-            RejectionReason::create($reason);
+            RejectionReason::updateOrCreate(['code' => $reason['code']], $reason);
         }
     }
 }
